@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Credit Card Loan Approval</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💳 Credit Card Loan Approval</h1>
+            <p>Enter applicant details to get an instant ML-powered decision</p>
+        </header>
+
+        <form id="loanForm">
+            <div class="grid">
+                <div class="field">
+                    <label>Age</label>
+                    <input type="number" name="age" min="18" max="100" value="35" required />
+                </div>
+                <div class="field">
+                    <label>Annual Income ($)</label>
+                    <input type="number" name="income" min="0" value="65000" required />
+                </div>
+                <div class="field">
+                    <label>Credit Score (300-850)</label>
+                    <input type="number" name="credit_score" min="300" max="850" value="720" required />
+                </div>
+                <div class="field">
+                    <label>Employment Years</label>
+                    <input type="number" name="employment_years" min="0" value="5" required />
+                </div>
+                <div class="field">
+                    <label>Loan Amount ($)</label>
+                    <input type="number" name="loan_amount" min="0" value="20000" required />
+                </div>
+                <div class="field">
+                    <label>Existing Debt ($)</label>
+                    <input type="number" name="existing_debt" min="0" value="5000" required />
+                </div>
+                <div class="field">
+                    <label>Number of Credit Cards</label>
+                    <input type="number" name="num_credit_cards" min="0" value="2" required />
+                </div>
+                <div class="field">
+                    <label>Late Payments</label>
+                    <input type="number" name="late_payments" min="0" value="0" required />
+                </div>
+                <div class="field">
+                    <label>Dependents</label>
+                    <input type="number" name="dependents" min="0" value="1" required />
+                </div>
+            </div>
+
+            <button type="submit" id="submitBtn">Check Eligibility</button>
+        </form>
+
+        <div id="result" class="result hidden"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
